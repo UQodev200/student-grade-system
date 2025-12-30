@@ -1,0 +1,66 @@
+REAL : nilaiAkhir()
+REAL : identitas()
+REAL : dataMahasiswa()
+REAL : searchMahasiswa()
+REAL : sortingMahasiswa()
+
+MAIN PROGRAM
+    Kamus Data :
+        INTEGER : NPM;
+        STRING : Nama;
+        REAL : UTS, UAS, Tugas, nilaiAkhir;
+        BOOL : ulang = false
+        CHAR : opsi;
+
+    Tahap :
+        1. BEGIN
+        2. DO
+        3.  WRITE ("Pilih opsi yang akan dilakukan : ")
+        4.  Write (
+        5.      "1. Input data Mahasiswa"
+        6.      "2. Tampilkan data mahasiswa"
+        7.      "3. Cari data mahasiswa"
+        8.      "4. Urutkan data mahasiswa"
+        9.      "5. Keluar"
+        10. )
+        11. READ (opsi)
+        12. IF (opsi == 1) THEN
+        13.      CALL inputData();
+        14. ELSE IF (opsi == 2) THEN
+        15.     CALL dataMahasiswa();
+        16. ELSE IF (opsi == 3) THEN
+        17.     CALL searchMahasiswa();
+        18. ELSE IF (opsi 4 )
+        19.     CALL sortingMahasiswa()
+        20. ELSE
+        21.     CALL endTask();
+        22. ENDIF
+        23. WHILE (opsi == true) ENDWHILE
+        24. END
+
+FUNGSI
+REAL inputData()
+    Kamus Data :
+        STRING : nama[5], npm[5];
+        REAL : nilai[5][3]
+        INTEGER : i, jumlahMahasiswa = 0;
+
+    Tahap :
+        1. BEGIN
+        2. FOR (i = 0; i < 5; i++) 
+        3.      READ : nama[i]
+        4.      READ : npm[i]
+        5.      FOR (j = 0; j < 3; j++)
+        6.          READ : nilai[i][j]
+        7.          WRITE : (nilai[i][j])
+        8.      ENDFOR
+        9. ENDFOR
+        10.WRITE (
+        11.    "nama" : nama
+        12.    "npm" : npm
+        13.)
+        14.END
+ENDFUNCTION
+
+
+    
